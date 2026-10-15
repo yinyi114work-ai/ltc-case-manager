@@ -956,7 +956,17 @@ function captureNotionSession(){
 
     const tab=document.querySelector('.tab[data-target="casework"]');
     tab?.addEventListener('click',()=>{cmTrack('casework_open');showDisclaimer();setTimeout(()=>{renderAll();maybeNotify();},0);});
-    document.getElementById('cmDisclaimerAccept').onclick=()=>{localStorage.setItem(DISCLAIMER_KEY,'accepted');hideDisclaimer();};
+    const disclaimerAgree = document.getElementById('cmDisclaimerAgree');
+    const disclaimerAccept = document.getElementById('cmDisclaimerAccept');
+    const syncDisclaimerConsent = () => { disclaimerAccept.disabled = !disclaimerAgree.checked; };
+    disclaimerAgree.addEventListener('change', syncDisclaimerConsent);
+    syncDisclaimerConsent();
+    disclaimerAccept.onclick = () => {
+      if (!disclaimerAgree.checked) return;
+      try { localStorage.setItem(DISCLAIMER_KEY, 'accepted'); }
+      catch (error) { console.warn('無法記住使用前提醒的同意狀態。', error); }
+      hideDisclaimer();
+    };
     document.getElementById('cmDisclaimerClose').onclick=hideDisclaimer;
     document.getElementById('cmPrivacyOpen').onclick=()=>document.getElementById('cmDisclaimer').classList.add('show');
     document.getElementById('cmMonth').onchange=e=>{selectedMonth=e.target.value||currentMonth;renderAll();};

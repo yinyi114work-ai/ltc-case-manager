@@ -115,3 +115,10 @@
 }
 .cm-notion-actions a.secondary{display:inline-block;text-decoration:none}
 .cm-notion-actions a[hidden]{display:none!important}
+
+/* Social links under the homepage logo. */
+.social-links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:16px 0;}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid #d6b99b;border-radius:999px;color:#79583e;background:#fff9f1;text-decoration:none;font-size:15px;font-weight:600;}
+.social-links a:hover{background:#f0e1d0;}
+.social-links a:focus-visible{outline:3px solid #79583e;outline-offset:3px;}
+#cmDisclaimerAccept:disabled{opacity:.5;cursor:not-allowed;}
