@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>長照研究室｜給長照人的免費工具箱</title>
-  <link rel="stylesheet" href="style.css?v=24.6" />
+  <link rel="stylesheet" href="style.css?v=24.7" />
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6H934JVD52"></script>
   <script>
@@ -145,6 +145,19 @@
     <button id="addFeeRow" class="primary" type="button">＋新增碼別</button>
   </div>
   <div id="feeRows" class="fee-rows"></div>
+  <aside class="fee-frequency-guide panel" aria-labelledby="feeFrequencyTitle">
+    <h3 id="feeFrequencyTitle">每週服務次數 → 每月預估次數</h3>
+    <dl class="fee-frequency-list">
+      <div><dt>一週 1 次</dt><dd>5 次／月</dd></div>
+      <div><dt>一週 2 次</dt><dd>9 次／月</dd></div>
+      <div><dt>一週 3 次</dt><dd>14 次／月</dd></div>
+      <div><dt>一週 4 次</dt><dd>18 次／月</dd></div>
+      <div><dt>一週 5 次</dt><dd>23 次／月</dd></div>
+      <div><dt>一週 6 次</dt><dd>27 次／月</dd></div>
+      <div><dt>一週 7 次</dt><dd>31 次／月</dd></div>
+    </dl>
+    <p>以上數字均為預估，以每月 4.5 週計算；實際次數依當月天數與排班調整。</p>
+  </aside>
   <div class="result-grid">
     <div class="result"><span>預估使用額度</span><b id="feeTotal">$0</b></div>
     <div class="result"><span>CMS可用額度</span><b id="feeQuota">$0</b></div>

@@ -124,3 +124,13 @@
 #cmDisclaimerAccept:disabled{opacity:.5;cursor:not-allowed;}
 
 .footer-data-basis{display:block;margin-top:10px;font-size:.8rem;line-height:1.65;}
+
+.fee-frequency-guide{margin-top:12px;padding:16px;}
+.fee-frequency-guide h3{margin:0 0 12px;font-size:1rem;color:var(--accent2);}
+.fee-frequency-list{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:0;}
+.fee-frequency-list>div{text-align:center;background:#f6ede2;border-radius:12px;padding:10px 6px;}
+.fee-frequency-list dt{color:var(--muted);font-size:.9rem;}
+.fee-frequency-list dd{margin:3px 0 0;font-weight:700;color:var(--ink);}
+.fee-frequency-guide p{margin:12px 0 0;font-size:.85rem;color:var(--muted);}
+@media(max-width:700px){.fee-frequency-list{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:360px){.fee-frequency-list{grid-template-columns:repeat(2,minmax(0,1fr));}}
