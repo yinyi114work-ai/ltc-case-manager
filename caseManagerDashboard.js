@@ -25,6 +25,7 @@
   let db = null;
   let selectedMonth = currentMonth;
   let visitFilter = 'all';
+  let showAllOverdueTodos = false;
 
   // GA4 only receives anonymous feature-use events. No case names, notes or visit content.
   function cmTrack(name, params={}){
@@ -708,8 +709,8 @@ function captureNotionSession(){
 
   function renderTodos(){
     const el=document.getElementById('cmTodoList');
-    const list=state.todos.filter(t=>t.date.slice(0,7)===selectedMonth).sort((a,b)=>Number(a.done)-Number(b.done)||a.date.localeCompare(b.date));
-    if(!list.length){el.innerHTML='<div class="cm-empty">這個月還沒有待辦事項。</div>';return;}
+    const list=state.todos.filter(t=>showAllOverdueTodos?(!t.done&&t.date<todayISO):(t.date.slice(0,7)===selectedMonth)).sort((a,b)=>Number(a.done)-Number(b.done)||a.date.localeCompare(b.date));
+    if(!list.length){el.innerHTML='<div class="cm-empty">目前沒有符合條件的待辦事項。</div>';return;}
     const p={high:'重要',normal:'一般',low:'稍後'};
     const types={general:'一般任務',incident:'異常事件',resource:'資源連結'};
     el.innerHTML=list.map(t=>{const type=t.type||'general';return `<div class="cm-todo ${t.done?'done':''}" data-todo="${t.id}"><label class="cm-todo-check"><input type="checkbox" data-action="toggleTodo" ${t.done?'checked':''}><span></span></label><div class="cm-todo-main"><strong>${esc(t.title)}</strong><div class="cm-small">${esc(t.date)}　<span class="cm-type ${type}">${types[type]||'一般任務'}</span>　<span class="cm-priority ${t.priority}">${p[t.priority]||'一般'}</span>${t.note?`　${esc(t.note)}`:''}</div></div><button class="cm-link danger" data-action="deleteTodo">刪除</button></div>`}).join('');
@@ -763,6 +764,11 @@ function captureNotionSession(){
     const homeToday=(state.homeVisits||[]).filter(v=>v.date===todayISO).length;
     const rows=[['逾期追蹤',overdue,'需要優先處理'],['今天追蹤',today,'今天到期'],['本月家／電訪未完成',pending,'依目前月份計算'],['今天已安排家訪',homeToday,'行事曆安排']];
     el.innerHTML=rows.map(([label,count,note])=>`<div class="cm-focus-item"><div><strong>${label}</strong><small>${note}</small></div><b>${count}</b></div>`).join('');
+    const controls=document.getElementById('cmOverdueControls');
+    if(controls){
+      controls.innerHTML=`<div class="cm-overdue-actions"><button type="button" class="secondary" id="cmShowOverdue">${showAllOverdueTodos?'返回本月待辦':`查看全部逾期（${overdue}）`}</button></div><p class="cm-legal-note">可跨月份查看逾期待辦，逐筆勾選完成；完成後會保留紀錄並自動更新逾期數量。</p>`;
+      document.getElementById('cmShowOverdue').onclick=()=>{showAllOverdueTodos=!showAllOverdueTodos;renderTodos();renderHomeFocus();document.getElementById('cmTodoList')?.scrollIntoView({behavior:'smooth',block:'nearest'});};
+    }
   }
 
   function renderAll(){
