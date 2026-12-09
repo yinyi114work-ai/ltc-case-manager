@@ -13,6 +13,9 @@
     gtag('js', new Date());
     gtag('config', 'G-6H934JVD52');
   </script>
+<style id="family-home-layout">
+#toolHome,#supervisorToolHome{max-width:1120px;margin:18px auto 28px;padding:0 16px;box-sizing:border-box}#toolHome .tool-home-heading,#supervisorToolHome .tool-home-heading{text-align:left;margin:0 0 20px}#toolHome .tool-home-heading h2,#supervisorToolHome .tool-home-heading h2{font-size:1.35rem;margin:0 0 5px}#toolHome .tool-home-heading p,#supervisorToolHome .tool-home-heading p{font-size:.85rem;color:#75695d} .home-category{margin:0 0 22px}.home-category-title{display:flex;align-items:baseline;gap:10px;margin:0 0 9px;font-size:1rem;color:#51473e;font-weight:700}.home-category-title small{font-size:.75rem;font-weight:400;color:#796d60}.home-category .home-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.home-category .home-grid.family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-category .home-grid .tool-card,.home-category .home-grid .supervisor-tool-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;gap:7px;min-height:112px;padding:13px;box-sizing:border-box;border:1px solid #e6d9c9;border-radius:15px;background:#fffdf8;color:#443b32;text-decoration:none;box-shadow:none;font:inherit;position:relative}.home-category .home-grid .tool-card-icon{display:flex;align-items:center;justify-content:center;width:34px;height:34px;background:#f1e5d6;color:#86664e;border-radius:9px;flex:none}.home-category .tool-card-icon svg{width:22px;height:22px}.home-category .home-grid strong{font-size:.94rem;line-height:1.35}.home-category .home-grid small{font-size:.76rem;line-height:1.45;color:#74685c}.home-category .tool-card-copy{display:flex;flex-direction:column;gap:4px}.home-category .tool-card-arrow{display:none}.home-category .family-grid .tool-card,.home-category .family-grid .supervisor-tool-card{background:#f4f7ef;border-color:#ccd7c6}.home-category .family-grid .tool-card-icon{background:#e1e9dc;color:#57715b}.home-category .home-grid .tool-card-featured{background:#f9ecdb}.home-category .home-grid .new-tag{font-size:.65rem;color:#526b50;font-style:normal;margin-left:3px}.home-category .home-grid a:focus-visible,.home-category .home-grid button:focus-visible{outline:2px solid #789078;outline-offset:2px}@media(max-width:650px){.home-category .home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-category .home-grid .tool-card,.home-category .home-grid .supervisor-tool-card{padding:12px;min-height:110px}.home-category-title{flex-wrap:wrap;gap:4px 9px}}
+</style>
 </head>
 <body>
 <header class="hero">
@@ -24,60 +27,28 @@
   </nav>
 </header>
 
-<section id="toolHome" class="tool-home" aria-label="長照研究室功能首頁">
-  <div class="tool-home-inner">
-    <div class="tool-home-heading">
-      <h2>今天要用哪個工具？</h2>
-      <p>免費、獨立操作，工作台資料保留於本機。</p>
-    </div>
-
-    <div class="tool-group">
-      <div class="tool-group-title"><span>工作管理</span><small>紀錄、追蹤與日常工作</small></div>
-      <div class="tool-card-grid">
-        <button class="tool-card tool-card-featured" type="button" data-home-target="casework">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M3 10h18M8 6V3h8v3M9 15h6"/></svg></span><span class="tool-card-copy"><strong>個管工作台</strong><small>案量、家電訪、待辦與行事曆</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <button class="tool-card" type="button" data-home-target="phone">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3l4 5-3 3c1 3 3 5 6 6l3-3 5 4c-1 4-4 4-7 3C7 18 3 12 3 7c0-2 1-3 4-4Z"/></svg></span><span class="tool-card-copy"><strong>電訪輔助生成器</strong><small>整理電訪內容，快速生成紀錄</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <button class="tool-card" type="button" data-home-target="careplan">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span class="tool-card-copy"><strong>照顧計畫生成器</strong><small>把評估資訊整理成照顧計畫</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <a class="tool-card genogram-card" href="./genogram/"><span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v7M5 12h14M5 12v4M19 12v4"/><rect x="9" y="2" width="6" height="5"/><rect x="2" y="16" width="6" height="6"/><circle cx="19" cy="19" r="3"/></svg></span><span class="tool-card-copy"><strong>家系圖小工具 <em class="new-tag">NEW</em></strong><small>點人加人，快速繪製家庭關係</small></span><span class="tool-card-arrow">→</span></a>
-      </div>
-    </div>
-
-    <div class="tool-group">
-      <div class="tool-group-title"><span>查詢工具</span><small>需要查資料時，從這裡開始</small></div>
-      <div class="tool-card-grid">
-        <button class="tool-card" type="button" data-home-target="codes">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1 3-2 6-3 10-1V4c-3-1-7-2-10 1v15"/></svg></span><span class="tool-card-copy"><strong>碼別介紹</strong><small>查服務碼別、金額與注意事項</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <button class="tool-card" type="button" data-home-target="atlas">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M11 8l1 7h6l3 5M12 11h5M9 10a6 6 0 1 0 7 9"/></svg></span><span class="tool-card-copy"><strong>輔具及無障礙圖鑑</strong><small>用圖片快速找輔具與補助品項</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <a class="tool-card" href="./law/" data-law-card>
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M3 7h18M6 7l-4 8h8L6 7m12 0-4 8h8l-4-8"/></svg></span><span class="tool-card-copy"><strong>長照法規速查</strong><small>搜尋規定、函示與官方來源</small></span><span class="tool-card-arrow">→</span>
-        </a>
-        <button class="tool-card" type="button" data-home-target="renewal">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16h6m3-6h4m-4 4h4"/></svg></span><span class="tool-card-copy"><strong>換證檢核器</strong><small>快速檢查長照小卡換證積分</small></span><span class="tool-card-arrow">→</span>
-        </button>
-      </div>
-    </div>
-
-    <div class="tool-group">
-      <div class="tool-group-title"><span>計算工具</span><small>額度與費用快速試算</small></div>
-      <div class="tool-card-grid">
-        <button class="tool-card" type="button" data-home-target="quota">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"/></svg></span><span class="tool-card-copy"><strong>額度計算器</strong><small>快速查看 CMS 各項可用額度</small></span><span class="tool-card-arrow">→</span>
-        </button>
-        <button class="tool-card" type="button" data-home-target="fee">
-          <span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M5 12h1m12 0h1"/></svg></span><span class="tool-card-copy"><strong>民眾自付試算</strong><small>估算部分負擔、超額與剩餘額度</small></span><span class="tool-card-arrow">→</span>
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="toolHome" class="tool-home" aria-label="長照研究室功能首頁"><div class="tool-home-inner"><div class="tool-home-heading">
+<h2>今天要用哪個工具？</h2>
+<p>免費、獨立操作，工作台資料保留於本機。</p>
+</div><div class="home-category"><div class="home-category-title">工作管理<small>日常紀錄與追蹤</small></div><div class="home-grid "><button class="tool-card tool-card-featured" data-home-target="casework" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="15" rx="2" width="18" x="3" y="6"></rect><path d="M3 10h18M8 6V3h8v3M9 15h6"></path></svg></span><span class="tool-card-copy"><strong>個管工作台</strong><small>案量、家電訪、待辦與行事曆</small></span><span class="tool-card-arrow">→</span>
+</button><button class="tool-card" data-home-target="phone" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M7 3l4 5-3 3c1 3 3 5 6 6l3-3 5 4c-1 4-4 4-7 3C7 18 3 12 3 7c0-2 1-3 4-4Z"></path></svg></span><span class="tool-card-copy"><strong>電訪輔助生成器</strong><small>整理電訪內容，快速生成紀錄</small></span><span class="tool-card-arrow">→</span>
+</button><button class="tool-card" data-home-target="careplan" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M9 8h6M9 12h6M9 16h4"></path></svg></span><span class="tool-card-copy"><strong>照顧計畫生成器</strong><small>把評估資訊整理成照顧計畫</small></span><span class="tool-card-arrow">→</span>
+</button></div></div><div class="home-category"><div class="home-category-title">家庭評估工具<small>家庭關係與支持系統</small></div><div class="home-grid family-grid"><a class="tool-card genogram-card" href="./genogram/"><span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 5v7M5 12h14M5 12v4M19 12v4"></path><rect height="5" width="6" x="9" y="2"></rect><rect height="6" width="6" x="2" y="16"></rect><circle cx="19" cy="19" r="3"></circle></svg></span><span class="tool-card-copy"><strong>家系圖小工具 </strong><small>點人加人，快速繪製家庭關係</small></span><span class="tool-card-arrow">→</span></a><a class="tool-card" href="./eco/"><span class="tool-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><circle cx="4" cy="4" r="2.5"/><circle cx="20" cy="4" r="2.5"/><circle cx="4" cy="20" r="2.5"/><circle cx="20" cy="20" r="2.5"/><path d="M6 6l3 3m6 0 3-3M6 18l3-3m6 0 3 3"/></svg></span><span class="tool-card-copy"><strong>生態圖小工具 <em class="new-tag">NEW</em></strong><small>繪製支持資源、關係強度與流向</small></span></a></div></div><div class="home-category"><div class="home-category-title">查詢工具<small>快速查找實務資訊</small></div><div class="home-grid "><button class="tool-card" data-home-target="codes" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1 3-2 6-3 10-1V4c-3-1-7-2-10 1v15"></path></svg></span><span class="tool-card-copy"><strong>碼別介紹</strong><small>查服務碼別、金額與注意事項</small></span><span class="tool-card-arrow">→</span>
+</button><button class="tool-card" data-home-target="atlas" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"></circle><path d="M11 8l1 7h6l3 5M12 11h5M9 10a6 6 0 1 0 7 9"></path></svg></span><span class="tool-card-copy"><strong>輔具及無障礙圖鑑</strong><small>用圖片快速找輔具與補助品項</small></span><span class="tool-card-arrow">→</span>
+</button><a class="tool-card" data-law-card="" href="./law/">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M3 7h18M6 7l-4 8h8L6 7m12 0-4 8h8l-4-8"></path></svg></span><span class="tool-card-copy"><strong>長照法規速查</strong><small>搜尋規定、函示與官方來源</small></span><span class="tool-card-arrow">→</span>
+</a><button class="tool-card" data-home-target="renewal" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><circle cx="8" cy="11" r="2"></circle><path d="M5 16h6m3-6h4m-4 4h4"></path></svg></span><span class="tool-card-copy"><strong>換證檢核器</strong><small>快速檢查長照小卡換證積分</small></span><span class="tool-card-arrow">→</span>
+</button></div></div><div class="home-category"><div class="home-category-title">計算工具<small>額度與費用試算</small></div><div class="home-grid "><button class="tool-card" data-home-target="quota" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M8 6h8M8 11h1m6 0h1m-8 4h1m6 0h1m-8 4h1m6 0h1"></path></svg></span><span class="tool-card-copy"><strong>額度計算器</strong><small>快速查看 CMS 各項可用額度</small></span><span class="tool-card-arrow">→</span>
+</button><button class="tool-card" data-home-target="fee" type="button">
+<span class="tool-card-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="5"></rect><circle cx="12" cy="12" r="3"></circle><path d="M5 12h1m12 0h1"></path></svg></span><span class="tool-card-copy"><strong>民眾自付試算</strong><small>估算部分負擔、超額與剩餘額度</small></span><span class="tool-card-arrow">→</span>
+</button></div></div></div></section>
 
 <nav class="tabs tool-legacy-tabs" aria-hidden="true">
   <button class="tab" data-target="quota">額度計算器</button>
