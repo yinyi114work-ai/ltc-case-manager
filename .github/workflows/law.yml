@@ -1,0 +1,14 @@
+name: 法規來源異動檢查
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 22 * * *'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install requests beautifulsoup4
+      - run: python3 law/check.py
