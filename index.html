@@ -202,7 +202,7 @@
       <div class="cm-notion-strip"><div><span id="cmNotionStatus" class="cm-notion-pill">尚未連結</span><strong> Notion</strong><small id="cmNotionDetail">連結後可同步到自己的 Notion 工作空間。</small></div><div class="cm-notion-actions"><button id="cmNotionConnect" class="secondary" type="button">連結 Notion</button><button id="cmNotionSync" class="secondary" type="button" hidden>立即同步</button><a id="cmNotionOpen" class="secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>查看 Notion 表格</a><button id="cmNotionDisconnect" class="cm-link" type="button" hidden>中斷連結</button></div><div id="cmNotionMessage" class="cm-notion-message" aria-live="polite"></div></div>
       <div id="cmNewCasePanel" class="cm-newcase-card" hidden><div class="cm-newcase-title"><strong>新增個案</strong><button id="cmCloseNewCase" class="cm-link" type="button">收起</button></div><div class="cm-form-grid cm-case-form">
         <label>個案名／代稱<input id="cmCaseName"></label><label>CMS<select id="cmCaseCms"><option value="">未填</option><option value="1">CMS 1</option><option value="2">CMS 2</option><option value="3">CMS 3</option><option value="4">CMS 4</option><option value="5">CMS 5</option><option value="6">CMS 6</option><option value="7">CMS 7</option><option value="8">CMS 8</option></select></label>
-        <label>身分別<select id="cmCaseIdentity"><option value="">未填</option><option>一般戶</option><option>中低收入戶</option><option>低收入戶</option></select></label><label>案別<select id="cmCaseType"><option value="general">一般新案</option><option value="transfer">轉案</option><option value="discharge">出備案</option></select></label>
+        <label>身分別<select id="cmCaseIdentity"><option value="">未填</option><option>第一類</option><option>第二類</option><option>第三類</option></select></label><label>案別<select id="cmCaseType"><option value="general">一般新案</option><option value="transfer">轉案</option><option value="discharge">出備案</option></select></label>
         <label>開案日期<input id="cmOpenDate" type="date"></label><label id="cmDischargeDateWrap" hidden>出院日期<input id="cmDischargeDate" type="date"></label>
         <label>收案狀況<select id="cmCaseIntake"><option value="">未填</option><option>新案待處理</option><option>已聯繫</option><option>已完成家訪</option><option>計畫處理中</option><option>服務銜接中</option><option>已完成收案</option></select></label>
         <label>計畫進度<select id="cmCasePlan"><option value="">未填</option><option>待擬照顧計畫</option><option>計畫撰寫中</option><option>待送審</option><option>送審中</option><option>退回修改</option><option>已完成</option></select></label>
@@ -302,7 +302,7 @@
     <div class="cm-detail-sections">
       <section><h4>個案概況與計畫</h4><div class="cm-detail-grid">
 <label>個案名／代稱<input id="cmEditName"></label><label>CMS<select id="cmEditCms"><option value="">未填</option><option value="1">CMS 1</option><option value="2">CMS 2</option><option value="3">CMS 3</option><option value="4">CMS 4</option><option value="5">CMS 5</option><option value="6">CMS 6</option><option value="7">CMS 7</option><option value="8">CMS 8</option></select></label>
-<label>身分別<select id="cmEditIdentity"><option value="">未填</option><option>一般戶</option><option>中低收入戶</option><option>低收入戶</option></select></label><label>案別<select id="cmEditCaseType"><option value="general">一般新案</option><option value="transfer">轉案</option><option value="discharge">出備案</option></select></label>
+<label>身分別<select id="cmEditIdentity"><option value="">未填</option><option>第一類</option><option>第二類</option><option>第三類</option></select></label><label>案別<select id="cmEditCaseType"><option value="general">一般新案</option><option value="transfer">轉案</option><option value="discharge">出備案</option></select></label>
 <label>開案日期<input id="cmEditOpenDate" type="date"></label><label id="cmEditDischargeWrap">出院日期<input id="cmEditDischargeDate" type="date"></label>
 <label>收案狀況<select id="cmEditIntake"><option value="">未填</option><option>新案待處理</option><option>已聯繫</option><option>已完成家訪</option><option>計畫處理中</option><option>服務銜接中</option><option>已完成收案</option></select></label>
 <label>計畫進度<select id="cmEditPlan"><option value="">未填</option><option>待擬照顧計畫</option><option>計畫撰寫中</option><option>待送審</option><option>送審中</option><option>退回修改</option><option>已完成</option></select></label>
@@ -345,7 +345,7 @@
     history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+'#casework');
   }catch(e){console.error('Notion session capture failed',e);}
 })();
-</script><script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script><script src="serviceData.js?v=17.7"></script><script src="script.js?v=17.7"></script><script src="caseManagerDashboard.js?v=24.6"></script>
+</script><script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script><script src="serviceData.js?v=17.7"></script><script src="script.js?v=17.7"></script><script src="caseManagerDashboard.js?v=20261215-id"></script>
 
 <script>
 (function(){

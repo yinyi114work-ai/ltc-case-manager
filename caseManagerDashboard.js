@@ -49,7 +49,7 @@
   function activeNow(c){return c.status!=='closed';}
   function migrateCase(c){
     if(!c||typeof c!=='object')return c;
-    c.cms=c.cms||'';c.identity=c.identity||'';c.caseType=c.caseType||'general';c.dischargeDate=c.dischargeDate||'';c.prevPhoneMonth=c.prevPhoneMonth||'';c.intakeStatus=c.intakeStatus||'';c.planStatus=c.planStatus||'';
+    c.cms=c.cms||'';c.identity=ltcIdentityLabel(c.identity);c.caseType=c.caseType||'general';c.dischargeDate=c.dischargeDate||'';c.prevPhoneMonth=c.prevPhoneMonth||'';c.intakeStatus=c.intakeStatus||'';c.planStatus=c.planStatus||'';
     c.assessmentDate=c.assessmentDate||'';c.aa01Date=c.aa01Date||'';
     c.respite=c.respite||{startMonth:'',endMonth:'',balance:''};
     c.disability=c.disability||{type:'none',expiryDate:''};
@@ -1016,3 +1016,11 @@ function captureNotionSession(){
   }
   window.addEventListener('DOMContentLoaded',init);
 })();
+
+function ltcIdentityLabel(value) {
+  const label = String(value || '').trim();
+  if (['低收','低收戶','低收入戶','一類'].includes(label)) return '第一類';
+  if (['中低收','中低收戶','中低收入戶','二類'].includes(label)) return '第二類';
+  if (['一般戶','三類'].includes(label)) return '第三類';
+  return label;
+}
